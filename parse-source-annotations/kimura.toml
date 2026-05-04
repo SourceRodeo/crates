@@ -1,0 +1,10 @@
+discovery_paths = ["_project/BACKLOG.md", "SPECS.md", "ARCH.md", "PATTERNS.md"]
+always_allowed_paths = ["_project/**", "kimura.toml"]
+always_allowed_commands = []
+
+[vcs]
+mode = "jj"
+
+[vcs.auto_squash]
+empty_diffs = true
+exclude = ["ARCH.md", "Cargo.lock", "Cargo.toml", "PATTERNS.md", "SPECS.md", "kimura.toml", "mise.toml", "special.toml", "src/**"]

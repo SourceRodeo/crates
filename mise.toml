@@ -1,0 +1,8 @@
+[tools]
+rust = "stable"
+
+[tasks.fmt]
+run = "cargo fmt"
+
+[tasks.test]
+run = "cargo test"

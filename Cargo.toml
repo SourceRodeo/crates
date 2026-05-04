@@ -1,0 +1,3 @@
+[workspace]
+members = ["parse-source-annotations"]
+resolver = "2"

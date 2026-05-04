@@ -1,0 +1,6 @@
+/target
+**/target
+**/.kimura
+**/_project
+**/AGENTS.md
+.DS_Store
